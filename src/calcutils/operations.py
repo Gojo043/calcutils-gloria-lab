@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 """
 operations.py
 Core arithmetic and statistical helper functions for calcutils.
